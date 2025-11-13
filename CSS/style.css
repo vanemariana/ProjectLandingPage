@@ -1,0 +1,832 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&display=swap');
+
+* {
+    margin: 0.1%;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --main-colorWhite: white;
+    --main-colorLightGray: #D9D9D9;
+    --main-colorDarkGray: #C5C5C5;
+    --main-colorVeryDarkGray: #A2A2A282;
+    --main-colorVeryDarkGrayPlus: #949494;
+    --main-colorRed: #B20000;
+    --main-colorBlue: #0010A1;
+    --main-colorBlack: #000000;
+    --main-colorYellow: #E2C324;
+    --main-colorLightBlue: #515F91;
+    --main-colorFooter1: #FFFFFF99;
+    --main-colorFooter2: #F0F0F0;
+ }
+/* Navegación del encabezado */
+.gridContainer {
+    display: grid;
+    grid-template-columns: 2.5% 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    margin-left: 4%;
+}
+.gridContainer img {
+    width: 100%;
+    padding: 12%;
+}
+.gridContainer nav {
+    display: inline-block;
+    width: 100%;
+    justify-items: start;
+}
+.gridContainer a {
+    font-family: 'ABeeZee', sans-serif;
+    font-size: medium;
+    text-decoration: none;
+    color: var(--main-colorBlack);
+}
+.list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5%;
+}
+.controlsMargin {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 75%;
+}
+.wrapper {
+    display: flex;
+    flex-direction: row;
+}
+.wrapperBurger {
+    display: contents;
+    flex-direction: row;
+}
+.wrapperBurger img {
+    display: none;
+}
+/* Coche New Mercedes CLS*/
+.divWrapper {
+    position: relative;
+    display: flex;
+}
+.divWrapper img {
+    width: 100%;
+}
+.largeHeading {
+    position: absolute;
+    top: 24%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: var(--main-colorWhite);
+    font-family: "Abhaya Libre", serif;
+    font-size: clamp(1rem, 3.5vw, 6rem);
+}
+.smallHeading {
+    position: absolute;
+    top: 30%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+    color: var(--main-colorWhite);
+    font-family: 'ABeeZee', sans-serif;
+    font-size: clamp(0.5rem, 1.5vw, 1.5rem);
+}
+/*Section galleryCard - Galería de Coches */
+.galleryCard {
+    border-radius: 10px;
+    margin: 1%;
+}
+Ul {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    list-style-type: none;
+    gap: 45px;
+}
+.containerCardFather ul > li {
+    flex-basis: 650px;
+    flex-grow: 1;
+    background-color: var(--main-colorLightGray);
+    border-radius: 20px;
+    margin: 1%;
+}
+.brandCard {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+}
+.brandA {
+    margin-top: 4.5%;
+    margin-bottom: 2%;
+    margin-left: 5%;
+    padding: 0%;
+    color: var(--main-colorBlack);
+    font-size: 250%;
+    font-family: 'ABeeZee', sans-serif;
+}
+.brandB {
+    margin-top: 0%;
+    margin-left: 5%;
+    padding: 0%;
+    color: var(--main-colorBlack);
+    font-size: 140%;
+    font-family: 'ABeeZee', sans-serif;
+}
+ul > li > img {
+    width: 100%;
+}
+.containerCardFooter {
+    display: grid;
+    grid-template-columns: 65% 1fr;
+    padding: 2%;
+ }
+.leftSection button {
+    border-radius: 40px;
+    border: none;
+    width: 30%;
+    padding: 6%;
+    font-size: medium;
+    font-family: 'ABeeZee', sans-serif;
+    cursor: pointer;
+}
+.colorSelector {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 6px;
+}
+.buttonGris {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorDarkGray);
+    border: none;
+    cursor: pointer;
+}
+.buttonRojo {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorRed);
+    border: none;
+    cursor: pointer;
+}
+.buttonAzul {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorBlue);
+    border: none;
+    cursor: pointer;
+}
+.buttonNegro {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorBlack);
+    border: none;
+    cursor: pointer;
+}
+.buttonAmarillo {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorYellow);
+    border: none;
+    cursor: pointer;
+}
+.buttonAzulClaro {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    background-color: var(--main-colorLightBlue);
+    border: none;
+    cursor: pointer;
+}
+/* Section Find your nearest */
+.divBigTitle {
+    display:grid;
+    grid-template-rows: repeat(2, 1fr);
+}
+.titleFind {
+    width: 60%;
+    padding-left: 3%;
+    font-family: "Abhaya Libre", serif;
+    word-wrap: break-word;
+    font-size: clamp(3rem, 5vw, 7rem);
+}
+.browse {
+    width: 60%;
+    padding-left: 3%;
+    font-family: 'ABeeZee', sans-serif;
+    word-wrap: break-word;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+}
+/* Section Discover your local Mercedes partner store */
+.TextMediNeWrap img {
+    width: 100%;
+    display: block;
+} 
+.textMediNeWrapDiv {
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+    background-color: var(--main-colorVeryDarkGray);
+    transform: translate(15%, -150%);
+    border-radius: 15px;
+    width: 30%;
+}
+.textMediaNewText {
+    color: var(--main-colorWhite);
+    padding: 35px;
+    font-family: 'ABeeZee', sans-serif;
+    font-size: clamp(0.5rem, 3vw, 3rem);
+}
+.textMediaNewTextBoton {
+    border-radius: 40px;
+    border: none;
+    width: 50%;
+    height: 30%;
+    padding: 7%;
+    font-size: x-small;
+    font-family: 'ABeeZee', sans-serif;
+    cursor: pointer;
+}
+.textMediNeWrapDiv button {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-left: 5%;
+}
+/*Section galería de Confort - Technology - Accesories*/
+.sectionFeatBigNewDesk {
+    display: flex;
+    gap: 1%;
+    margin: 3%;
+    margin-top: -10%;
+}
+.slickTrack1 {
+    background-color: var(--main-colorLightGray);
+    border-radius: 10px;
+ }
+.featBikeNewHeadTit img {
+    display: block;
+    width: 95%;
+    padding-left: 5%;
+}
+.titleSlickSlide {
+    font-family: 'ABeeZee', sans-serif;
+    font-size: large;
+    padding: 3%;
+    margin: 2.5%;
+}
+.featBikeNewHeadTit button {
+    padding: 3%;
+    margin: 7%;
+    border-radius: 30px;
+    border: none;
+    font-family: 'ABeeZee', sans-serif;
+    font-size: xx-small;
+    width: 30%;
+    background-color: var(--main-colorWhite);
+    cursor: pointer;
+}
+.rectangle {
+    margin: 0%;
+    padding: 0%;
+}
+progress {
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 4%;
+    border-radius: 5px;
+}
+progress::-webkit-progress-bar {
+    background-color: var(--main-colorLightGray);
+    border-radius: 5px;
+}
+progress::-webkit-progress-value {
+    background-color: var(--main-colorVeryDarkGrayPlus);
+    border-radius: 5px;
+}
+/* Coche Red as tentation*/
+.textMedNewForgroun {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    margin-bottom: -90%;
+}
+.textMedNewForgroun img {
+    display: block;
+    width: 100%;
+}
+.largeHeading2 {
+    position: absolute;
+    transform: translate(40%, 800%);
+    color: var(--main-colorWhite);
+    font-size: clamp(1rem, 3.5vw, 6rem);
+    font-family: 'ABeeZee', sans-serif;
+}
+.smallHeading2 {
+    position: absolute;    
+    transform: translate(45%, 800%);
+    color: var(--main-colorWhite);
+    font-size: clamp(0.2rem, 1vw, 1.5rem);
+    font-family: 'ABeeZee', sans-serif;
+    word-wrap: break-word;
+    width: 25%;
+}
+/* Section Texto e Imagen de neumático */
+.SectionTextMediaElement8 {
+    display: grid;
+    width: 100%;
+}
+.TextMediaElement8 {
+    display: grid;    
+    grid-template-columns: 50% 50%;
+}
+.imageTextMediaElement8 img{
+    display: block;
+    width: 100%;
+    margin-bottom: 6%;
+    object-fit: cover;
+}
+.textMediaStaticForeground {
+    margin-top: 13%;
+    padding: 5%;
+}
+.textMediaStaticText {
+    font-family: 'ABeeZee', sans-serif;
+    font-size: clamp(2rem, 3vw, 6rem);
+    color: var(--main-colorBlack);
+}
+.titleTextMediaStaticText {  
+    font-family: 'ABeeZee', sans-serif;
+    font-size: clamp(1rem, 1vw, 2rem);
+    margin-top: 13%;
+}
+.botonTextMediaStaticText {
+    margin-top: 16%;   
+}
+.botonTextMediaStaticText a{
+    font-family: 'ABeeZee', sans-serif;
+    font-size: larger;
+    text-decoration: none;    
+    color: var(--main-colorBlack);
+}
+/* Section Footer */
+footer {
+    background-color: rgb(61, 61, 61);
+    height: 81%;    
+}
+.footerBackground {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+}
+.footerCustomText {
+    color: var(--main-colorWhite);
+    font-family: 'ABeeZee', sans-serif;
+    align-content: center;
+    padding-left: 15%;
+    padding-top: 0.5%; 
+    font-size: small;
+}
+.botonWrap {  
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    padding: 5%;
+}
+.botonWrap button {
+    border-radius: 50px;
+    border: none;
+    font-family: 'ABeeZee', sans-serif;
+    padding: 15%;
+    width: 200%; 
+    font-size: x-small;
+    cursor: pointer;
+}
+.footerEsuscripContain {
+    background-color: var(--main-colorBlack);
+    padding: 7%; 
+}
+.footerMenus {
+    padding: 2%;
+}
+.footerMenuTitleDesktop {
+    color: var(--main-colorWhite);
+    text-align: center;
+    font-size: medium;
+    font-family: 'ABeeZee', sans-serif;
+    margin: 2%;
+}
+.footerEsuscripDescrip {
+    color: var(--main-colorWhite);
+    text-align: center;
+    font-size: smaller;
+    margin: 2%;
+}
+.footerEsuscripTextContain {
+    position: relative;
+    display: flex;
+    justify-content: center;    
+}
+.nombreInput {
+    width: 40%;
+    height: 5%;
+    border-radius: 30px;
+    background-color: #000000;
+    border: white solid 2px;
+    padding: 5px 80px; 
+}
+.inputButton {
+    position: absolute;
+    height: 100%;
+    border-radius: 30px;
+    width: 15%;
+    left: 57%;
+    color: var(--main-colorBlack);
+    font-size: medium;
+    cursor: pointer;
+}
+.footerEmailPrivacityPolicy {
+    color: var(--main-colorWhite);
+    display: flex;
+    text-align: center;
+    justify-content: center; 
+    margin: 2%;
+}
+.footerEmailPrivacityPolicy p {
+    padding: 2%;
+    font-size: larger;
+}
+.footerMenus {
+    padding: 5%;
+    display: flex;
+    gap: 30%;
+}
+.footerMenus > ul {
+    display: block;
+    list-style: none;
+    color: var(--main-colorFooter1);
+    font-size: medium;
+} 
+.footerMenus ul > li:first-child {
+    color: var(--main-colorFooter2);
+    font-size: 145%;
+}
+.footerSocialIconsContainer {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 35px;
+}
+.footerSocialIconsContainer ul {
+    display: flex;
+    width: 100%;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px;
+}
+.footerSocialIconsContainer ul>li>img {
+    display: flex;
+    width: 140%;
+    justify-content: center; 
+    align-items: center;
+    gap: 20px;
+}
+.footerTopScrollButonPadre {
+    background: none; 
+    border: none;     
+    padding-right: 0%;       
+    cursor: pointer; 
+    margin-left: 100%;
+}
+.footerTopScrollButon {
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center; 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%;
+}
+.footerTopScrollButon img {
+    width: 60%; 
+    height: 60%;
+    object-fit: contain; 
+    border-radius: 50%;
+}
+
+ @media screen and (max-width: 640px) {
+/* Navegación del encabezado */
+.gridContainer {
+    display: grid;
+    grid-template-columns: 4.5% 1fr;
+    justify-items: center;
+    align-items: center;
+}
+.gridContainer nav {
+    display: none;
+}
+.controlsMargin {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 75%;
+}
+.wrapperBurger {
+    display: contents;
+    flex-direction: row;
+}
+.wrapperBurger img {
+    display: block;
+    object-fit: cover;
+    padding: 20%;
+}
+/* Coche New Mercedes CLS*/
+.largeHeading {
+    top: 75%;
+    left: 35%;
+}
+.smallHeading {
+    top: 85%;
+    left: 32%;
+}
+/*Section galleryCard - Galería de Coches */
+ul {
+    gap: 5px;
+}
+.brandA {
+    text-align: center;
+    font-size: 140%;
+}
+.brandB {
+    text-align: center;
+    font-size: 95%;
+}
+.containerCardFooter {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+ }
+.leftSection button {
+    border-radius: 50px;
+    width: 130%;
+    padding: 12%;
+    font-size: small;
+    background-color: var(--main-colorWhite);
+}
+.colorSelector {
+    display: none;
+}
+/* Section Find your nearest */
+.sectionBigTitle {
+    display: contents;
+}
+.titleFind {
+    text-align: center;
+    width: auto;
+}
+.browse {
+    text-align: center;
+    width: auto;
+    object-fit: cover;
+    margin: 5%;
+}
+/* Section Discover your local Mercedes partner store */
+.sectionTextMediNeWrap {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.TextMediNeWrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+.TextMediNeWrap img {
+    display: block;
+    width: 200%;
+    height: 100%;
+} 
+.textMediNeWrapDiv {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 170%;
+    justify-items: center;
+    text-align: center;
+    transform: translate(-50%, 5%);
+    justify-content: center;
+}
+.textMediaNewText {
+    font-size: x-large;
+    padding: 2%;
+}
+.textMediNeWrapDiv button {
+    display: flex;
+    align-items: center;
+    margin: 2%;
+    width: 70%;    
+}
+.textMediaNewTextBoton {
+    justify-content: center;
+}
+/*Section galería de Confort - Technology - Accesories*/
+.sectionFeatBigNewDesk {
+    margin-top: 10%;
+}
+.slickTrack1 {
+    position: absolute;
+    display: block;
+    width: 90%;
+    height: auto;
+    margin-top: 10%;
+}
+.featBikeNewHeadTit {
+    display: grid;
+    grid-template-rows: 0.25fr 1fr 0.25fr;
+    align-items: center;
+    justify-items: center;
+}
+.featBikeNewHeadTit img {
+    margin-top: 1%;
+    height: 90%;
+}
+.titleSlickSlide {
+    display: grid;
+    grid-template-columns: 1fr;
+    font-size: x-large;
+    justify-items: center;
+}
+.featBikeNewHeadTit button {
+    display: grid;
+    grid-template-rows: 1fr;
+    justify-items: center;
+    width: 50%;
+    font-size: smaller;
+}
+.rectangle {
+    margin-top: 110%;
+}
+/* Coche Red as tentation*/
+.SectionTextMedNewForgroun { 
+    margin-top: 5%;
+}
+.textMedNewForgroun {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+.largeHeading2 {
+    display: none;
+}
+.smallHeading2 {
+    display: none;
+}
+.textMedNewForgrounTexto {
+    background-image: url("./Text-media-new_foreground.jpg");
+    height: 180px;
+    width: 90%;
+    margin-top: 40%;
+}
+/* Section Texto e Imagen de neumático */
+.TextMediaElement8 {
+    display: flex;
+    flex-direction: column-reverse; 
+}
+.imageTextMediaElement8 img{
+    margin: 2%;
+}
+.textMediaStaticForeground {
+    margin-top: 13%;
+    padding: 5%;
+}
+.textMediaStaticText {
+    font-size: larger;
+    text-align: center;
+}
+.titleTextMediaStaticText {  
+    font-size: medium;
+    text-align: center;
+}
+.botonTextMediaStaticText {
+    display: flex;
+    justify-content: center;
+}
+.botonTextMediaStaticText a{
+    font-size: small;
+}
+/* Section Footer */
+.footerBackground {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footerCustomText {
+    display: flex;
+    text-align: center;
+    padding-left: 0;
+    font-size: small;
+    margin: 5%;
+}   
+.botonWrap {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 50%;
+    padding: 5%;
+}
+.botonWrap button {
+    padding: 10%;
+    width: 100%;
+}
+.footerContainer {
+    background-color: var(--main-colorBlack);
+    padding: 2%;
+}
+.footerMenuTitleDesktop {
+    font-size: small;
+    padding: 2%;
+}
+.footerEsuscripDescrip {
+    font-size: small;
+    padding: 2%;
+    }
+.nombreInput {
+    width: 100%;
+    height: 30px;
+    padding: 1%;
+}
+.inputButton {
+    width: 50%;
+    font-size: x-small;
+}
+.footerEmailPrivacityPolicy {
+    font-size: xx-small;
+    margin: 2%;
+    text-align: start;
+}
+.footerMenus {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.footerMenus > ul {
+    color: #FFFFFF99;
+    font-size: small;
+} 
+.footerMenus ul > li:first-child {
+    font-size: medium;
+}
+.footerSocialIconsContainer ul {
+    gap: 5%;
+    padding: 3%;
+}
+.footerSocialIconsContainer ul>li>img {
+    width: 80%;
+}
+.footerTopScrollButonPadre {
+    margin-left: 90%;
+}
+}
+
+
+@media screen and (min-width: 640px) and (max-width: 1280px) { 
+/*Section galleryCard - Galería de Coches */
+.containerCardFather ul > li {
+    flex-basis: 400px;
+}
+.brandA {
+    font-size: x-large;
+}
+.brandB {
+    font-size: medium;
+}
+.containerCardFooter {
+    display: grid;
+    grid-template-columns: 65% 1fr;
+    padding: 2%;
+ }
+.leftSection button {
+    width: 40%;
+    background-color: var(--main-colorWhite);
+}
+.buttonGris {
+    width: 50%;
+    height: 50%;
+}
+.buttonRojo {
+    width: 50%;
+    height: 50%;
+}
+.buttonAzul {
+    width: 50%;
+    height: 50%;
+}
+.buttonNegro {
+    width: 50%;
+    height: 50%;
+}
+.buttonAmarillo {
+    width: 50%;
+    height: 50%;
+} 
+.buttonAzulClaro {
+    width: 50%;
+    height: 50%;
+}
+}
